@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "sdk": "1.0",
+  "id": "my-module",
+  "name": "MY MODULE",
+  "version": "0.1.0",
+  "shortCode": "MY",
+  "colour": "#4cc2a0",
+  "ports": [
+    { "id": "cv_in", "label": "IN", "kind": "cv_in" },
+    { "id": "cv_out", "label": "OUT", "kind": "cv_out" }
+  ],
+  "params": [
+    { "key": "amount", "label": "AMOUNT", "min": -1, "max": 1, "default": 0.5 },
+    { "key": "offset", "label": "OFFSET", "min": -1, "max": 1, "default": 0 }
+  ],
+  "controls": ["knob", "jack", "lcd"],
+  "screen": "bar",
+  "memoryBytes": 4096
+}
