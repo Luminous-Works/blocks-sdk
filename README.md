@@ -4,6 +4,18 @@ Make a CV module for BLOCKS, Lumina.Aerospace's modular synthesizer, without its
 A module reads control voltages, thinks, and writes control voltages. It never touches
 audio.
 
+## Screenshots from BLOCKS
+
+| | |
+|---|---|
+| ![Skull Rock](screenshots/skull-rock.jpg)<br>Skull Rock | ![LIGHT ARC](screenshots/light-arc.jpg)<br>LIGHT ARC |
+| ![Pop City](screenshots/pop-city.jpg)<br>Pop City | ![Banana Atoll](screenshots/banana-atoll.jpg)<br>Banana Atoll |
+| ![Pterodactyl Peak](screenshots/pterodactyl-peak.jpg)<br>Pterodactyl Peak | ![Doom Island](screenshots/doom-island.jpg)<br>Doom Island |
+| ![Upsilon Station](screenshots/upsilon-station.jpg)<br>Upsilon Station | ![Andromeda](screenshots/andromeda.jpg)<br>Andromeda |
+| ![Jade Courtyard](screenshots/jade-courtyard.jpg)<br>Jade Courtyard | ![Ghost Maze](screenshots/ghost-maze.jpg)<br>Ghost Maze |
+| ![Lawn Bowls by the bay](screenshots/lawn-bowls-bay.jpg)<br>Lawn Bowls by the bay | ![The Classic studio](screenshots/studio-classic.jpg)<br>The Classic studio |
+| ![Boot screen](screenshots/boot-sequence.jpg)<br>Boot screen |  |
+
 ## No coding
 
 Paste the whole of [PASTE_INTO_A_CHAT.md](PASTE_INTO_A_CHAT.md) into a chat assistant, say
