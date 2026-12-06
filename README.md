@@ -53,6 +53,13 @@ appears in that list: click it to add a block, then wire its jacks.
 A Game Lounge for playing together over a local network is planned. It is not here yet,
 and this SDK covers CV modules only.
 
+## Your module's own shell (SDK 1.1)
+
+A manifest may carry `"shell": { "hp": 8, "metal": "silver" }` (with `"sdk": "1.1"`). `hp` sets the
+module's width in Eurorack HP, 4 to 84, so the BLOCKS rack row sets it beside its neighbours at
+exactly that width, like a real case. `metal` is one of aluminium, silver, platinum, rhodium,
+copper. SDK 1.0 modules load unchanged.
+
 ## Licence
 
 The files in this repository are under the [MIT licence](LICENSE). It does not cover

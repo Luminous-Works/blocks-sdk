@@ -53,7 +53,7 @@ CV runs -1..1. At full depth into pitch, 1.0 is one octave, so one semitone is 1
 | Field | Rule |
 |---|---|
 | `schema` | `1` |
-| `sdk` | `"1.0"` |
+| `sdk` | `"1.0"`, or `"1.1"` if the manifest has a `shell` |
 | `id` | lowercase, one word, 2-32 characters (letters, digits, hyphen), starts with a letter |
 | `name` | 1-24 characters, ALL CAPITALS |
 | `version` | `"x.y.z"`, start at `"0.1.0"` |
@@ -65,6 +65,7 @@ CV runs -1..1. At full depth into pitch, 1.0 is one octave, so one semitone is 1
 | `screen` | one of `"meter"`, `"scope"`, `"dial"`, `"ring"`, `"bar"`, `"timeline"`, `"lanes"`. `timeline` suits clocks: the first four outputs over the last 1.2 s. `lanes` suits modules that work on an input: the first four outputs as played, over 4 s, as filled lanes |
 | `memoryBytes` | 1 to 1048576 |
 | `presets` | optional but wanted: up to 32 `{ "name", "values": { param key: value } }`; names ALL CAPITALS, 1-24 characters |
+| `shell` | optional, needs `"sdk": "1.1"`. Your module's own wrapper: `{ "hp": 4 to 84, "metal": "aluminium" \| "silver" \| "platinum" \| "rhodium" \| "copper" }`. `hp` is the width in Eurorack HP (one HP is about 23 px), so a slim module sits in a slim shell with no empty panel round it; leave it out and you get 16 HP. `metal` is the plate the face is cut from. Both are optional and nothing else is allowed in `shell` |
 
 ## kernel.wat
 
