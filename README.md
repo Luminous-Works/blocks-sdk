@@ -1,4 +1,4 @@
-# BLOCKS CV Module SDK 1.0 (beta)
+# BLOCKS CV Module SDK 1.1 (beta)
 
 Make a CV module for BLOCKS, Lumina.Aerospace's modular synthesizer, without its source.
 A module reads control voltages, thinks, and writes control voltages. It never touches
@@ -15,6 +15,31 @@ audio.
 | ![Jade Courtyard](screenshots/jade-courtyard.jpg)<br>Jade Courtyard | ![Ghost Maze](screenshots/ghost-maze.jpg)<br>Ghost Maze |
 | ![Lawn Bowls by the bay](screenshots/lawn-bowls-bay.jpg)<br>Lawn Bowls by the bay | ![The Classic studio](screenshots/studio-classic.jpg)<br>The Classic studio |
 | ![Boot screen](screenshots/boot-sequence.jpg)<br>Boot screen |  |
+
+## What you have to build with
+
+Current as of BLOCKS 0.59.42.
+
+| | |
+|---|---|
+| Kind of module | CV only: clocks, LFOs, envelopes, sequencers, logic, random, slew, shapers |
+| Jacks | up to 8, `cv_in` or `cv_out` |
+| Knobs | up to 16, plain or with a name per position |
+| Screens | `meter`, `scope`, `dial`, `ring`, `bar`, `timeline`, `lanes` |
+| Presets | up to 32 of your own |
+| Shell | 4 to 84 HP; aluminium, silver, platinum, rhodium or copper |
+| Maths from the app | `sin cos tan exp log pow tanh` |
+| Memory | up to 1 MiB |
+
+Not open to outside modules yet: audio (oscillators, effects, samplers), your own panel
+artwork, and games.
+
+**Knobs click into place.** A knob rests only on set positions: every `step` if it has 100
+or fewer, otherwise round multiples of it. Holding Shift moves one `step` at a time.
+
+**Testing against a sound.** Wire your outputs to a sound module (CAPSULE, the new sample
+player, takes CV on pitch, start and level), then press **SOLO** on that module to hear it
+alone.
 
 ## No coding
 

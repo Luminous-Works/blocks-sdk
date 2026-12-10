@@ -48,6 +48,9 @@ interface. BLOCKS draws the panel itself from your manifest.
 It reads control voltages, thinks, and writes control voltages. It never touches audio.
 CV runs -1..1. At full depth into pitch, 1.0 is one octave, so one semitone is 1/12.
 
+You have CV only. Audio modules, custom artwork and games are not open to outside modules.
+If the person asks for one, say so and offer the nearest CV module.
+
 ## manifest.json
 
 | Field | Rule |
@@ -60,7 +63,7 @@ CV runs -1..1. At full depth into pitch, 1.0 is one octave, so one semitone is 1
 | `shortCode` | 2-4 capitals or digits |
 | `colour` | `"#rrggbb"` |
 | `ports` | at most 8; each `{ "id", "label", "kind" }`; `kind` is `"cv_in"` or `"cv_out"`; ids unique; label 1-12 characters |
-| `params` | at most 16; each `{ "key", "label", "min", "max", "default" }`; keys unique; label 1-12 characters; `min < max`; default inside the range. Optional `step` (the knob's detent), or, for a switch-like knob with whole min and max, `names` (one name per step, 1-12 characters) |
+| `params` | at most 16; each `{ "key", "label", "min", "max", "default" }`; keys unique; label 1-12 characters; `min < max`; default inside the range. Optional `step`: the finest move. The knob clicks into set positions (every `step` if there are 100 or fewer, otherwise round multiples of it; Shift moves one `step`), or, for a switch-like knob with whole min and max, `names` (one name per step, 1-12 characters) |
 | `controls` | any of `"knob"`, `"jack"`, `"lcd"` |
 | `screen` | one of `"meter"`, `"scope"`, `"dial"`, `"ring"`, `"bar"`, `"timeline"`, `"lanes"`. `timeline` suits clocks: the first four outputs over the last 1.2 s. `lanes` suits modules that work on an input: the first four outputs as played, over 4 s, as filled lanes |
 | `memoryBytes` | 1 to 1048576 |
