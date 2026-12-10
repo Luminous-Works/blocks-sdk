@@ -18,7 +18,7 @@ audio.
 
 ## What you have to build with
 
-Current as of BLOCKS 0.59.42.
+Current as of BLOCKS 0.59.43.
 
 | | |
 |---|---|
